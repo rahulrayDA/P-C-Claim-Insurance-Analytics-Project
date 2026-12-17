@@ -1,16 +1,3 @@
-# Property and casualty (P&C) Claim insurance Analytics Project
-<p align="center">
-  <img src="assets/claimshield-logo.png" alt="ClaimShield Logo" width="180" />
-</p>
-
-<h1 align="center">ClaimShield — P&C Claims Intelligence</h1>
-
-<p align="center">
-  <strong>End-to-End Property & Casualty Insurance Analytics Dashboard in Power BI</strong>
-</p>
-
----
-
 ## 📌 Project Overview
 **ClaimShield** is a multi-page executive Power BI solution built for Property & Casualty (P&C) insurers to monitor underwriting margins, claims pipeline velocity, catastrophe exposure, and Special Investigations Unit (SIU) fraud referrals across **Auto**, **Homeowners**, **Commercial Property**, and **General Liability** lines.
 
